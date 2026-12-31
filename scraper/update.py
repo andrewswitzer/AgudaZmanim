@@ -29,7 +29,7 @@ from parsing import MONTHS
 ROOT = Path(__file__).resolve().parent.parent
 DATA_DIR = ROOT / "docs" / "data"
 SOURCES_DIR = DATA_DIR / "sources"
-SITE_URL = "https://eliyahuswitzer.github.io/AgudaZmanim/"
+SITE_URL = "https://andrewswitzer.github.io/AgudaZmanim/"
 # Old calendars are dropped once their last day is this far in the past.
 KEEP_DAYS_AFTER_END = 30
 
