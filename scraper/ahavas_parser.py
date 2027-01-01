@@ -40,9 +40,10 @@ LABELS = {
 }
 TIME = r"\d{1,2}:\d{2}"
 # "1:30*", "6:20***(thru 9/25)", "7:20**(begins 9/22)", "4:00***(not on 12/20)"
-FOOTER_TIME = re.compile(rf"({TIME}[*♦]*)\s*(?:\((thru|begins|not on)\s+(\d{{1,2}})/(\d{{1,2}})\))?")
-# Some months say "Mincha Times (in addition to above)", others just "Mincha (in addition to above)".
-FOOTER_LINE = re.compile(r"^(.*?)\s*(Mincha|Ma'ariv|Ma’ariv)(?:\s+Times)?\s*\(in addition to above\)\s*:\s*(.*)$",
+FOOTER_TIME = re.compile(rf"({TIME}[*♦]*)\s*(?:\((thru|begins|starting|not on)\s+(\d{{1,2}})/(\d{{1,2}})\))?")
+# The wording changes month to month: "Mincha Times (in addition to above)", "Mincha (in addition
+# to above)", "Mincha Times (+ above)".
+FOOTER_LINE = re.compile(r"^(.*?)\s*(Mincha|Ma'ariv|Ma’ariv)(?:\s+Times)?\s*\((?:in addition to|\+)\s*above\)\s*:\s*(.*)$",
                          re.IGNORECASE)
 WEEKDAY_WORDS = {"sun": 6, "sunday": 6, "mon": 0, "monday": 0, "tues": 1, "tuesday": 1,
                  "wed": 2, "wednesday": 2, "thurs": 3, "thursday": 3, "fri": 4, "friday": 4,
@@ -97,23 +98,26 @@ def parse_footer(lines, year, month):
 
 
 def apply_footer(day, day_date, rules):
-    """Replaces '& below' with the extra times that apply on this date."""
+    """
+    Replaces '& below' with the extra times that apply on this date. If the footer
+    couldn't be read, '& below' stays, so the list doesn't look complete.
+    """
     for item in day["items"]:
         if "below" not in item["time"]:
             continue
-        item["time"] = re.sub(r"\s*&?\s*below\s*", "", item["time"]).strip().rstrip(",")
         extra = []
         for rule in rules:
             if rule["label"] != item["label"] or day_date.weekday() not in rule["days"]:
                 continue
             for time_text, limit in rule["times"]:
                 if limit and ((limit[0] == "thru" and day_date > limit[1])
-                              or (limit[0] == "begins" and day_date < limit[1])
+                              or (limit[0] in ("begins", "starting") and day_date < limit[1])
                               or (limit[0] == "not on" and day_date == limit[1])):
                     continue
                 extra.append(time_text)
         if extra:
-            times = [t for t in re.split(r",\s*", item["time"]) if t] + extra
+            listed = re.sub(r"\s*&?\s*below\s*", "", item["time"]).strip().rstrip(",")
+            times = [t for t in re.split(r",\s*", listed) if t] + extra
             item["time"] = ", ".join(sorted(times, key=sort_key_evening))
 
 
@@ -141,6 +145,16 @@ def first_cell_date(day_number, column, month, year):
         if (candidate.weekday() + 1) % 7 == column:
             return candidate
     raise ParseError(f"Could not date the first cell (day {day_number}, column {column})")
+
+
+def reading_order(words, tolerance=5):
+    """Sorts words by printed row, then left to right. Numbers in one row can sit a hair apart."""
+    rows = []
+    for word in sorted(words, key=lambda w: w["top"]):
+        if not rows or word["top"] - rows[-1][0]["top"] > tolerance:
+            rows.append([])
+        rows[-1].append(word)
+    return [word for row in rows for word in sorted(row, key=lambda w: w["x0"])]
 
 
 def match_day_cells(candidates, columns, month, year):
@@ -203,12 +217,11 @@ def parse_pdf(path):
         # Each day cell is anchored by its civil date: a bold Times number from 1 to 31
         # sitting in a calendar column. (The year in the title is bold Times too, but
         # is out of that range.) match_day_cells drops any that aren't really dates.
-        candidates = sorted((w for w in words
-                             if "TimesNewRomanPS-Bold" in w["fontname"] and w["text"].isdigit()
-                             and 1 <= int(w["text"]) <= 31
-                             and columns[0] - 2 <= w["x0"] < columns[-1]
-                             and w["top"] < grid_bottom),
-                            key=lambda w: (w["top"], w["x0"]))
+        candidates = reading_order(w for w in words
+                                   if "TimesNewRomanPS-Bold" in w["fontname"] and w["text"].isdigit()
+                                   and 1 <= int(w["text"]) <= 31
+                                   and columns[0] - 2 <= w["x0"] < columns[-1]
+                                   and w["top"] < grid_bottom)
         if not candidates:
             raise ParseError("No day numbers found")
         cells = match_day_cells(candidates, columns, month, year)
@@ -234,9 +247,8 @@ def parse_pdf(path):
         for index, (day_date, anchor) in enumerate(cells):
             column = column_of(anchor, columns)
             left, right = columns[column], columns[column + 1]
-            # The cell runs down to the next day in the same column.
-            below = [a["top"] for a in anchors[index + 1:]
-                     if left - 2 <= a["x0"] < right and a["top"] > anchor["top"] + 5]
+            # The cell runs down to the next week's row, even if that row has no day in this column.
+            below = [a["top"] for a in anchors[index + 1:] if a["top"] > anchor["top"] + 5]
             # Stop just short of the next day, whose Hebrew date prints a shade
             # higher than its date number.
             bottom = min(below) - 4 if below else grid_bottom
