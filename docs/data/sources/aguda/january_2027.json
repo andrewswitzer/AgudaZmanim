@@ -1,0 +1,1113 @@
+{
+  "file": "january_2027.pdf",
+  "url": "https://www.ayby.org/uploads/6/9/1/7/6917229/january_2027.pdf",
+  "sha256": "57aab6a593f946f2812a92ff8d92cb63388dd24e267688948ec62c7234f2e240",
+  "fetched": "2027-01-01T13:44:42+00:00",
+  "month": "2027-01",
+  "legend": [],
+  "notes": [],
+  "days": [
+    {
+      "date": "2027-01-03",
+      "hebrew_date": "24 טבת",
+      "titles": [],
+      "items": [
+        {
+          "label": "Shacharis",
+          "time": "7:00, 7:30, 8:15, 8:50",
+          "bold": true
+        },
+        {
+          "label": "Mincha",
+          "time": "1:15 pm",
+          "bold": false
+        },
+        {
+          "label": "Mincha/Ma'ariv",
+          "time": "4:25 pm",
+          "bold": false
+        },
+        {
+          "label": "Ma'ariv",
+          "time": "8:15, 9:15, 10:00, 10:45",
+          "bold": false
+        }
+      ]
+    },
+    {
+      "date": "2027-01-04",
+      "hebrew_date": "25 טבת",
+      "titles": [],
+      "items": [
+        {
+          "label": "Earliest Talis & T'filin",
+          "time": "6:27 am",
+          "bold": false
+        },
+        {
+          "label": "Shacharis",
+          "time": "6:27, 7:00, 7:20, 8:15",
+          "bold": false
+        },
+        {
+          "label": "Mincha",
+          "time": "12:45, 1:40 pm",
+          "bold": false
+        },
+        {
+          "label": "Mincha/Ma'ariv",
+          "time": "4:25 pm",
+          "bold": false
+        },
+        {
+          "label": "Ma'ariv",
+          "time": "8:15, 9:15, 10:00, 10:45",
+          "bold": false
+        }
+      ]
+    },
+    {
+      "date": "2027-01-05",
+      "hebrew_date": "26 טבת",
+      "titles": [],
+      "items": [
+        {
+          "label": "Earliest Talis & T'filin",
+          "time": "6:27 am",
+          "bold": false
+        },
+        {
+          "label": "Shacharis",
+          "time": "6:27, 7:00, 7:30, 8:15",
+          "bold": false
+        },
+        {
+          "label": "Mincha",
+          "time": "12:45, 1:40 pm",
+          "bold": false
+        },
+        {
+          "label": "Mincha/Ma'ariv",
+          "time": "4:25 pm",
+          "bold": false
+        },
+        {
+          "label": "Ma'ariv",
+          "time": "8:15, 9:15, 10:00, 10:45",
+          "bold": false
+        }
+      ]
+    },
+    {
+      "date": "2027-01-06",
+      "hebrew_date": "27 טבת",
+      "titles": [],
+      "items": [
+        {
+          "label": "Earliest Talis & T'filin",
+          "time": "6:27 am",
+          "bold": false
+        },
+        {
+          "label": "Shacharis",
+          "time": "6:27, 7:00, 7:30, 8:15",
+          "bold": false
+        },
+        {
+          "label": "Mincha",
+          "time": "12:45, 1:40 pm",
+          "bold": false
+        },
+        {
+          "label": "Mincha/Ma'ariv",
+          "time": "4:25 pm",
+          "bold": false
+        },
+        {
+          "label": "Ma'ariv",
+          "time": "8:15, 9:15, 10:00, 10:45",
+          "bold": false
+        }
+      ]
+    },
+    {
+      "date": "2027-01-07",
+      "hebrew_date": "28 טבת",
+      "titles": [],
+      "items": [
+        {
+          "label": "Earliest Talis & T'filin",
+          "time": "6:27 am",
+          "bold": false
+        },
+        {
+          "label": "Shacharis",
+          "time": "6:27, 7:00, 7:20, 8:15",
+          "bold": false
+        },
+        {
+          "label": "Mincha",
+          "time": "12:45, 1:40 pm",
+          "bold": false
+        },
+        {
+          "label": "Mincha/Ma'ariv",
+          "time": "4:25 pm",
+          "bold": false
+        },
+        {
+          "label": "Ma'ariv",
+          "time": "8:15, 9:15, 10:00, 10:45",
+          "bold": false
+        }
+      ]
+    },
+    {
+      "date": "2027-01-08",
+      "hebrew_date": "29 טבת",
+      "titles": [],
+      "items": [
+        {
+          "label": "Earliest Talis & T'filin",
+          "time": "6:27 am",
+          "bold": false
+        },
+        {
+          "label": "Shacharis",
+          "time": "6:27, 7:00, 7:30, 8:15",
+          "bold": false
+        },
+        {
+          "label": "Mincha",
+          "time": "1:40 pm",
+          "bold": false
+        },
+        {
+          "label": "Hadlakas Haneiros/Mincha",
+          "time": "4:27 pm",
+          "bold": false
+        }
+      ]
+    },
+    {
+      "date": "2027-01-09",
+      "hebrew_date": "1 שבט",
+      "titles": [
+        "ראש חודש שבט",
+        "וארא"
+      ],
+      "items": [
+        {
+          "label": "Shacharis",
+          "time": "7:15, 8:30",
+          "bold": false
+        },
+        {
+          "label": "Zman Krias Shma",
+          "time": "9:42 am",
+          "bold": false
+        },
+        {
+          "label": "Zman Tefillah",
+          "time": "10:29 am",
+          "bold": false
+        },
+        {
+          "label": "Zman Mincha Gedola",
+          "time": "12:34 pm",
+          "bold": false
+        },
+        {
+          "label": "Mincha",
+          "time": "1:45, 3:00, 4:10 pm",
+          "bold": false
+        },
+        {
+          "label": "Shiur",
+          "time": "3:25, 5:15 pm",
+          "bold": false
+        },
+        {
+          "label": "Ma'ariv",
+          "time": "5:36 pm",
+          "bold": false
+        }
+      ]
+    },
+    {
+      "date": "2027-01-10",
+      "hebrew_date": "2 שבט",
+      "titles": [],
+      "items": [
+        {
+          "label": "Shacharis",
+          "time": "7:00, 7:30, 8:15, 8:50",
+          "bold": true
+        },
+        {
+          "label": "Mincha",
+          "time": "1:15 pm",
+          "bold": false
+        },
+        {
+          "label": "Mincha/Ma'ariv",
+          "time": "4:30 pm",
+          "bold": false
+        },
+        {
+          "label": "Ma'ariv",
+          "time": "8:15, 9:15, 10:00, 10:45",
+          "bold": false
+        }
+      ]
+    },
+    {
+      "date": "2027-01-11",
+      "hebrew_date": "3 שבט",
+      "titles": [],
+      "items": [
+        {
+          "label": "Earliest Talis & T'filin",
+          "time": "6:26 am",
+          "bold": false
+        },
+        {
+          "label": "Shacharis",
+          "time": "6:26, 7:00, 7:20, 8:15",
+          "bold": false
+        },
+        {
+          "label": "Mincha",
+          "time": "12:45, 1:40 pm",
+          "bold": false
+        },
+        {
+          "label": "Mincha/Ma'ariv",
+          "time": "4:30 pm",
+          "bold": false
+        },
+        {
+          "label": "Ma'ariv",
+          "time": "8:15, 9:15, 10:00, 10:45",
+          "bold": false
+        }
+      ]
+    },
+    {
+      "date": "2027-01-12",
+      "hebrew_date": "4 שבט",
+      "titles": [],
+      "items": [
+        {
+          "label": "Earliest Talis & T'filin",
+          "time": "6:26 am",
+          "bold": false
+        },
+        {
+          "label": "Shacharis",
+          "time": "6:26, 7:00, 7:30, 8:15",
+          "bold": false
+        },
+        {
+          "label": "Mincha",
+          "time": "12:45, 1:40 pm",
+          "bold": false
+        },
+        {
+          "label": "Mincha/Ma'ariv",
+          "time": "4:30 pm",
+          "bold": false
+        },
+        {
+          "label": "Ma'ariv",
+          "time": "8:15, 9:15, 10:00, 10:45",
+          "bold": false
+        }
+      ]
+    },
+    {
+      "date": "2027-01-13",
+      "hebrew_date": "5 שבט",
+      "titles": [],
+      "items": [
+        {
+          "label": "Earliest Talis & T'filin",
+          "time": "6:26 am",
+          "bold": false
+        },
+        {
+          "label": "Shacharis",
+          "time": "6:26, 7:00, 7:30, 8:15",
+          "bold": false
+        },
+        {
+          "label": "Mincha",
+          "time": "12:45, 1:40 pm",
+          "bold": false
+        },
+        {
+          "label": "Mincha/Ma'ariv",
+          "time": "4:30 pm",
+          "bold": false
+        },
+        {
+          "label": "Ma'ariv",
+          "time": "8:15, 9:15, 10:00, 10:45",
+          "bold": false
+        }
+      ]
+    },
+    {
+      "date": "2027-01-14",
+      "hebrew_date": "6 שבט",
+      "titles": [],
+      "items": [
+        {
+          "label": "Earliest Talis & T'filin",
+          "time": "6:26 am",
+          "bold": false
+        },
+        {
+          "label": "Shacharis",
+          "time": "6:26, 7:00, 7:20, 8:15",
+          "bold": false
+        },
+        {
+          "label": "Mincha",
+          "time": "12:45, 1:40 pm",
+          "bold": false
+        },
+        {
+          "label": "Mincha/Ma'ariv",
+          "time": "4:30 pm",
+          "bold": false
+        },
+        {
+          "label": "Ma'ariv",
+          "time": "8:15, 9:15, 10:00, 10:45",
+          "bold": false
+        }
+      ]
+    },
+    {
+      "date": "2027-01-15",
+      "hebrew_date": "7 שבט",
+      "titles": [],
+      "items": [
+        {
+          "label": "Earliest Talis & T'filin",
+          "time": "6:25 am",
+          "bold": false
+        },
+        {
+          "label": "Shacharis",
+          "time": "6:25, 7:00, 7:30, 8:15",
+          "bold": false
+        },
+        {
+          "label": "Mincha",
+          "time": "1:40 pm",
+          "bold": false
+        },
+        {
+          "label": "Hadlakas Haneiros/Mincha",
+          "time": "4:35 pm",
+          "bold": false
+        }
+      ]
+    },
+    {
+      "date": "2027-01-16",
+      "hebrew_date": "8 שבט",
+      "titles": [
+        "בא"
+      ],
+      "items": [
+        {
+          "label": "Shacharis",
+          "time": "7:15, 8:30",
+          "bold": false
+        },
+        {
+          "label": "Zman Krias Shma",
+          "time": "9:42 am",
+          "bold": false
+        },
+        {
+          "label": "Zman Tefillah",
+          "time": "10:30 am",
+          "bold": false
+        },
+        {
+          "label": "Zman Mincha Gedola",
+          "time": "12:37 pm",
+          "bold": false
+        },
+        {
+          "label": "Mincha",
+          "time": "1:45, 3:10, 4:20 pm",
+          "bold": false
+        },
+        {
+          "label": "Shiur",
+          "time": "3:35, 5:20 pm",
+          "bold": false
+        },
+        {
+          "label": "Ma'ariv",
+          "time": "5:44 pm",
+          "bold": false
+        }
+      ]
+    },
+    {
+      "date": "2027-01-17",
+      "hebrew_date": "9 שבט",
+      "titles": [],
+      "items": [
+        {
+          "label": "Shacharis",
+          "time": "7:00, 7:30, 8:15, 8:50",
+          "bold": true
+        },
+        {
+          "label": "Mincha",
+          "time": "1:15 pm",
+          "bold": false
+        },
+        {
+          "label": "Mincha/Ma'ariv",
+          "time": "4:40 pm",
+          "bold": false
+        },
+        {
+          "label": "Ma'ariv",
+          "time": "8:15, 9:15, 10:00, 10:45",
+          "bold": false
+        }
+      ]
+    },
+    {
+      "date": "2027-01-18",
+      "hebrew_date": "10 שבט",
+      "titles": [],
+      "items": [
+        {
+          "label": "Earliest Talis & T'filin",
+          "time": "6:24 am",
+          "bold": false
+        },
+        {
+          "label": "Shacharis",
+          "time": "6:24, 7:00, 7:20, 8:15",
+          "bold": false
+        },
+        {
+          "label": "Mincha",
+          "time": "12:45, 1:40 pm",
+          "bold": false
+        },
+        {
+          "label": "Mincha/Ma'ariv",
+          "time": "4:40 pm",
+          "bold": false
+        },
+        {
+          "label": "Ma'ariv",
+          "time": "8:15, 9:15, 10:00, 10:45",
+          "bold": false
+        }
+      ]
+    },
+    {
+      "date": "2027-01-19",
+      "hebrew_date": "11 שבט",
+      "titles": [],
+      "items": [
+        {
+          "label": "Earliest Talis & T'filin",
+          "time": "6:24 am",
+          "bold": false
+        },
+        {
+          "label": "Shacharis",
+          "time": "6:25, 7:00, 7:30, 8:15",
+          "bold": false
+        },
+        {
+          "label": "Mincha",
+          "time": "12:45, 1:40 pm",
+          "bold": false
+        },
+        {
+          "label": "Mincha/Ma'ariv",
+          "time": "4:40 pm",
+          "bold": false
+        },
+        {
+          "label": "Ma'ariv",
+          "time": "8:15, 9:15, 10:00, 10:45",
+          "bold": false
+        }
+      ]
+    },
+    {
+      "date": "2027-01-20",
+      "hebrew_date": "12 שבט",
+      "titles": [],
+      "items": [
+        {
+          "label": "Earliest Talis & T'filin",
+          "time": "6:23 am",
+          "bold": false
+        },
+        {
+          "label": "Shacharis",
+          "time": "6:25, 7:00, 7:30, 8:15",
+          "bold": false
+        },
+        {
+          "label": "Mincha",
+          "time": "12:45, 1:40 pm",
+          "bold": false
+        },
+        {
+          "label": "Mincha/Ma'ariv",
+          "time": "4:40 pm",
+          "bold": false
+        },
+        {
+          "label": "Ma'ariv",
+          "time": "8:15, 9:15, 10:00, 10:45",
+          "bold": false
+        }
+      ]
+    },
+    {
+      "date": "2027-01-21",
+      "hebrew_date": "13 שבט",
+      "titles": [],
+      "items": [
+        {
+          "label": "Earliest Talis & T'filin",
+          "time": "6:23 am",
+          "bold": false
+        },
+        {
+          "label": "Shacharis",
+          "time": "6:23, 7:00, 7:20, 8:15",
+          "bold": false
+        },
+        {
+          "label": "Mincha",
+          "time": "12:45, 1:40 pm",
+          "bold": false
+        },
+        {
+          "label": "Mincha/Ma'ariv",
+          "time": "4:40 pm",
+          "bold": false
+        },
+        {
+          "label": "Ma'ariv",
+          "time": "8:15, 9:15, 10:00, 10:45",
+          "bold": false
+        }
+      ]
+    },
+    {
+      "date": "2027-01-22",
+      "hebrew_date": "14 שבט",
+      "titles": [],
+      "items": [
+        {
+          "label": "Earliest Talis & T'filin",
+          "time": "6:22 am",
+          "bold": false
+        },
+        {
+          "label": "Shacharis",
+          "time": "6:25, 7:00, 7:30, 8:15",
+          "bold": false
+        },
+        {
+          "label": "Mincha",
+          "time": "1:40 pm",
+          "bold": false
+        },
+        {
+          "label": "Hadlakas Haneiros/Mincha",
+          "time": "4:43 pm",
+          "bold": false
+        }
+      ]
+    },
+    {
+      "date": "2027-01-23",
+      "hebrew_date": "15 שבט",
+      "titles": [
+        "ט\"ו בשבט",
+        "בשלח"
+      ],
+      "items": [
+        {
+          "label": "Shacharis",
+          "time": "7:15, 8:30",
+          "bold": false
+        },
+        {
+          "label": "Zman Krias Shma",
+          "time": "9:41 am",
+          "bold": false
+        },
+        {
+          "label": "Zman Tefillah",
+          "time": "10:30 am",
+          "bold": false
+        },
+        {
+          "label": "Zman Mincha Gedola",
+          "time": "12:39 pm",
+          "bold": false
+        },
+        {
+          "label": "Mincha",
+          "time": "1:45, 3:15, 4:25 pm",
+          "bold": false
+        },
+        {
+          "label": "Shiur",
+          "time": "3:40, 5:30 pm",
+          "bold": false
+        },
+        {
+          "label": "Ma'ariv",
+          "time": "5:52 pm",
+          "bold": false
+        }
+      ]
+    },
+    {
+      "date": "2027-01-24",
+      "hebrew_date": "16 שבט",
+      "titles": [],
+      "items": [
+        {
+          "label": "Shacharis",
+          "time": "7:00, 7:30, 8:15, 8:50",
+          "bold": true
+        },
+        {
+          "label": "Mincha",
+          "time": "1:15 pm",
+          "bold": false
+        },
+        {
+          "label": "Mincha/Ma'ariv",
+          "time": "4:45 pm",
+          "bold": false
+        },
+        {
+          "label": "Ma'ariv",
+          "time": "8:15, 9:15, 10:00, 10:45",
+          "bold": false
+        }
+      ]
+    },
+    {
+      "date": "2027-01-25",
+      "hebrew_date": "17 שבט",
+      "titles": [],
+      "items": [
+        {
+          "label": "Earliest Talis & T'filin",
+          "time": "6:21 am",
+          "bold": false
+        },
+        {
+          "label": "Shacharis",
+          "time": "6:21, 7:00, 7:20, 8:15",
+          "bold": false
+        },
+        {
+          "label": "Mincha",
+          "time": "12:45, 1:40 pm",
+          "bold": false
+        },
+        {
+          "label": "Mincha/Ma'ariv",
+          "time": "4:45 pm",
+          "bold": false
+        },
+        {
+          "label": "Ma'ariv",
+          "time": "8:15, 9:15, 10:00, 10:45",
+          "bold": false
+        }
+      ]
+    },
+    {
+      "date": "2027-01-26",
+      "hebrew_date": "18 שבט",
+      "titles": [],
+      "items": [
+        {
+          "label": "Earliest Talis & T'filin",
+          "time": "6:20 am",
+          "bold": false
+        },
+        {
+          "label": "Shacharis",
+          "time": "6:25, 7:00, 7:30, 8:15",
+          "bold": false
+        },
+        {
+          "label": "Mincha",
+          "time": "12:45, 1:40 pm",
+          "bold": false
+        },
+        {
+          "label": "Mincha/Ma'ariv",
+          "time": "4:45 pm",
+          "bold": false
+        },
+        {
+          "label": "Ma'ariv",
+          "time": "8:15, 9:15, 10:00, 10:45",
+          "bold": false
+        }
+      ]
+    },
+    {
+      "date": "2027-01-27",
+      "hebrew_date": "19 שבט",
+      "titles": [],
+      "items": [
+        {
+          "label": "Shacharis",
+          "time": "6:25, 7:00, 7:30, 8:15",
+          "bold": false
+        },
+        {
+          "label": "Mincha",
+          "time": "12:45, 1:40 pm",
+          "bold": false
+        },
+        {
+          "label": "Mincha/Ma'ariv",
+          "time": "4:45 pm",
+          "bold": false
+        },
+        {
+          "label": "Ma'ariv",
+          "time": "8:15, 9:15, 10:00, 10:45",
+          "bold": false
+        }
+      ]
+    },
+    {
+      "date": "2027-01-28",
+      "hebrew_date": "20 שבט",
+      "titles": [],
+      "items": [
+        {
+          "label": "Earliest Talis & T'filin",
+          "time": "6:19 am",
+          "bold": false
+        },
+        {
+          "label": "Shacharis",
+          "time": "6:20, 7:00, 7:20, 8:15",
+          "bold": false
+        },
+        {
+          "label": "Mincha",
+          "time": "12:45, 1:40 pm",
+          "bold": false
+        },
+        {
+          "label": "Mincha/Ma'ariv",
+          "time": "4:45 pm",
+          "bold": false
+        },
+        {
+          "label": "Ma'ariv",
+          "time": "8:15, 9:15, 10:00, 10:45",
+          "bold": false
+        }
+      ]
+    },
+    {
+      "date": "2027-01-29",
+      "hebrew_date": "21 שבט",
+      "titles": [],
+      "items": [
+        {
+          "label": "Shacharis",
+          "time": "6:25, 7:00, 7:30, 8:15",
+          "bold": false
+        },
+        {
+          "label": "Mincha",
+          "time": "1:40 pm",
+          "bold": false
+        },
+        {
+          "label": "Hadlakas Haneiros/Mincha",
+          "time": "4:51 pm",
+          "bold": false
+        }
+      ]
+    },
+    {
+      "date": "2027-01-30",
+      "hebrew_date": "22 שבט",
+      "titles": [
+        "יתרו"
+      ],
+      "items": [
+        {
+          "label": "Shacharis",
+          "time": "7:15, 8:30",
+          "bold": false
+        },
+        {
+          "label": "Zman Krias Shma",
+          "time": "9:39 am",
+          "bold": false
+        },
+        {
+          "label": "Zman Tefillah",
+          "time": "10:29 am",
+          "bold": false
+        },
+        {
+          "label": "Zman Mincha Gedola",
+          "time": "12:41 pm",
+          "bold": false
+        },
+        {
+          "label": "Mincha",
+          "time": "1:45, 3:25, 4:35 pm",
+          "bold": false
+        },
+        {
+          "label": "Shiur",
+          "time": "3:50, 5:40 pm",
+          "bold": false
+        },
+        {
+          "label": "Ma'ariv",
+          "time": "6:01 pm",
+          "bold": false
+        }
+      ]
+    },
+    {
+      "date": "2027-01-31",
+      "hebrew_date": "23 שבט",
+      "titles": [],
+      "items": [
+        {
+          "label": "Shacharis",
+          "time": "7:00, 7:30, 8:15, 8:50",
+          "bold": true
+        },
+        {
+          "label": "Mincha",
+          "time": "1:15 pm",
+          "bold": false
+        },
+        {
+          "label": "Mincha/Ma'ariv",
+          "time": "4:55 pm",
+          "bold": false
+        },
+        {
+          "label": "Ma'ariv",
+          "time": "8:15, 9:15, 10:00, 10:45",
+          "bold": false
+        }
+      ]
+    },
+    {
+      "date": "2027-02-01",
+      "hebrew_date": "24 שבט",
+      "titles": [],
+      "items": [
+        {
+          "label": "Earliest Talis & T'filin",
+          "time": "6:15 am",
+          "bold": false
+        },
+        {
+          "label": "Shacharis",
+          "time": "6:20, 7:00, 7:20, 8:15",
+          "bold": false
+        },
+        {
+          "label": "Mincha",
+          "time": "12:45, 1:40 pm",
+          "bold": false
+        },
+        {
+          "label": "Mincha/Ma'ariv",
+          "time": "4:55 pm",
+          "bold": false
+        },
+        {
+          "label": "Ma'ariv",
+          "time": "8:15, 9:15, 10:00, 10:45",
+          "bold": false
+        }
+      ]
+    },
+    {
+      "date": "2027-02-02",
+      "hebrew_date": "25 שבט",
+      "titles": [],
+      "items": [
+        {
+          "label": "Shacharis",
+          "time": "6:25, 7:00, 7:30, 8:15",
+          "bold": false
+        },
+        {
+          "label": "Mincha",
+          "time": "12:45, 1:40 pm",
+          "bold": false
+        },
+        {
+          "label": "Mincha/Ma'ariv",
+          "time": "4:55 pm",
+          "bold": false
+        },
+        {
+          "label": "Ma'ariv",
+          "time": "8:15, 9:15, 10:00, 10:45",
+          "bold": false
+        }
+      ]
+    },
+    {
+      "date": "2027-02-03",
+      "hebrew_date": "26 שבט",
+      "titles": [],
+      "items": [
+        {
+          "label": "Shacharis",
+          "time": "6:25, 7:00, 7:30, 8:15",
+          "bold": false
+        },
+        {
+          "label": "Mincha",
+          "time": "12:45, 1:40 pm",
+          "bold": false
+        },
+        {
+          "label": "Mincha/Ma'ariv",
+          "time": "4:55 pm",
+          "bold": false
+        },
+        {
+          "label": "Ma'ariv",
+          "time": "8:15, 9:15, 10:00, 10:45",
+          "bold": false
+        }
+      ]
+    },
+    {
+      "date": "2027-02-04",
+      "hebrew_date": "27 שבט",
+      "titles": [],
+      "items": [
+        {
+          "label": "Shacharis",
+          "time": "6:20, 7:00, 7:20, 8:15",
+          "bold": false
+        },
+        {
+          "label": "Mincha",
+          "time": "12:45, 1:40 pm",
+          "bold": false
+        },
+        {
+          "label": "Mincha/Ma'ariv",
+          "time": "4:55 pm",
+          "bold": false
+        },
+        {
+          "label": "Ma'ariv",
+          "time": "8:15, 9:15, 10:00, 10:45",
+          "bold": false
+        }
+      ]
+    },
+    {
+      "date": "2027-02-05",
+      "hebrew_date": "28 שבט",
+      "titles": [],
+      "items": [
+        {
+          "label": "Shacharis",
+          "time": "6:25, 7:00, 7:30, 8:15",
+          "bold": false
+        },
+        {
+          "label": "Mincha",
+          "time": "1:40 pm",
+          "bold": false
+        },
+        {
+          "label": "Hadlakas Haneiros/Mincha",
+          "time": "5:00 pm",
+          "bold": false
+        }
+      ]
+    },
+    {
+      "date": "2027-02-06",
+      "hebrew_date": "29 שבט",
+      "titles": [
+        "משפטים"
+      ],
+      "items": [
+        {
+          "label": "Shacharis",
+          "time": "7:15, 8:30",
+          "bold": false
+        },
+        {
+          "label": "Zman Krias Shma",
+          "time": "9:36 am",
+          "bold": false
+        },
+        {
+          "label": "Zman Tefillah",
+          "time": "10:27 am",
+          "bold": false
+        },
+        {
+          "label": "Zman Mincha Gedola",
+          "time": "12:41 pm",
+          "bold": false
+        },
+        {
+          "label": "Mincha",
+          "time": "1:45, 3:30, 4:40 pm",
+          "bold": false
+        },
+        {
+          "label": "Shiur",
+          "time": "3:55, 5:45 pm",
+          "bold": false
+        },
+        {
+          "label": "Ma'ariv",
+          "time": "6:09 pm",
+          "bold": false
+        }
+      ]
+    }
+  ]
+}
